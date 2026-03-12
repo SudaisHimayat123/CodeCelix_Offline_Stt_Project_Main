@@ -1,0 +1,12 @@
+{
+  "model_name": "base",
+  "language": "ur",
+  "device": "auto",
+  "sample_rate": 16000,
+  "chunk_duration_s": 30,
+  "vad_energy_threshold": 0.01,
+  "log_dir": "./logs",
+  "flask_port": 5000,
+  "fp16": false,
+  "task": "transcribe"
+}

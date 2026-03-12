@@ -1,0 +1,44 @@
+[
+    {
+        "timestamp": "2026-03-08T20:15:49.538472",
+        "language": "en",
+        "text": "Hello.",
+        "latency_ms": 12443
+    },
+    {
+        "timestamp": "2026-03-08T20:16:00.182916",
+        "language": "en",
+        "text": "What are you doing?",
+        "latency_ms": 10641
+    },
+    {
+        "timestamp": "2026-03-08T20:16:27.963184",
+        "language": "en",
+        "text": "I'm a software engineer.",
+        "latency_ms": 12814
+    },
+    {
+        "timestamp": "2026-03-08T20:16:58.723789",
+        "language": "nn",
+        "text": "༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ ༼ �",
+        "latency_ms": 18589
+    },
+    {
+        "timestamp": "2026-03-08T20:17:08.762291",
+        "language": "en",
+        "text": "What's up?",
+        "latency_ms": 10032
+    },
+    {
+        "timestamp": "2026-03-08T20:17:20.137693",
+        "language": "en",
+        "text": "I hope you have a great day.",
+        "latency_ms": 11372
+    },
+    {
+        "timestamp": "2026-03-08T20:18:05.108265",
+        "language": "en",
+        "text": "I am testing you and you are all great.",
+        "latency_ms": 14136
+    }
+]

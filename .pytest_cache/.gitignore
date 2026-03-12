@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Logs
+logs/
+*.log
+*.json
+
+# AI Models (Agar koi local model file hai)
+*.bin

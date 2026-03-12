@@ -1,0 +1,43 @@
+{
+  "session_start": "2026-03-08T15:00:14.970882",
+  "session_end": "2026-03-08T15:01:33.361052",
+  "total_duration_ms": 78390,
+  "logs": [
+    {
+      "timestamp": "2026-03-08T15:00:29.430832",
+      "recognized_text": "Elohohi haalman berrapunkt",
+      "duration_ms": 14459,
+      "is_final": true
+    },
+    {
+      "timestamp": "2026-03-08T15:00:40.580665",
+      "recognized_text": "حواریو حواریو",
+      "duration_ms": 25609,
+      "is_final": true
+    },
+    {
+      "timestamp": "2026-03-08T15:00:45.523553",
+      "recognized_text": "حلو how are you",
+      "duration_ms": 30552,
+      "is_final": true
+    },
+    {
+      "timestamp": "2026-03-08T15:00:49.291642",
+      "recognized_text": "حواریو حواریو حواریو حواریو",
+      "duration_ms": 34320,
+      "is_final": true
+    },
+    {
+      "timestamp": "2026-03-08T15:00:58.072356",
+      "recognized_text": "iertうんir.",
+      "duration_ms": 43101,
+      "is_final": true
+    },
+    {
+      "timestamp": "2026-03-08T15:01:33.255304",
+      "recognized_text": "اگر ن",
+      "duration_ms": 78284,
+      "is_final": true
+    }
+  ]
+}

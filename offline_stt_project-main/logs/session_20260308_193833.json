@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2026-03-08T19:38:51.504828",
+        "language": "en",
+        "text": "Hello.",
+        "latency_ms": 14544
+    },
+    {
+        "timestamp": "2026-03-08T19:39:05.501818",
+        "language": "en",
+        "text": "Hello.",
+        "latency_ms": 13990
+    },
+    {
+        "timestamp": "2026-03-08T19:39:19.484120",
+        "language": "en",
+        "text": "Hello.",
+        "latency_ms": 13978
+    },
+    {
+        "timestamp": "2026-03-08T19:39:47.692545",
+        "language": "en",
+        "text": "What are you doing?",
+        "latency_ms": 14291
+    },
+    {
+        "timestamp": "2026-03-08T19:40:03.320374",
+        "language": "en",
+        "text": "Hello.",
+        "latency_ms": 15621
+    }
+]

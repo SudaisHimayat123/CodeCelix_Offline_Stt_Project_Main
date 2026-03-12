@@ -1,0 +1,29 @@
+# Core ASR
+faster-whisper
+torch>=2.0.0
+webrtcvad-wheels
+
+# Audio processing
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.1
+pydub>=0.25.1
+sounddevice>=0.4.6
+
+# Web API (mobile integration)
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.11.0
+
+# RTL Rendering
+arabic-reshaper
+python-bidi
